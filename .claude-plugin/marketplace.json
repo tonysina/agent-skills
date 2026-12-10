@@ -1,0 +1,34 @@
+{
+  "name": "tonysina-skills",
+  "description": "Tony Sina's skills for writing, thinking, and research",
+  "owner": {
+    "name": "Tony Sina"
+  },
+  "plugins": [
+    {
+      "name": "writing",
+      "description": "Writing and persuasion skills: humanizer, farnsworth-rhetoric, human-narrative, beyond-obvious, great-demo, start-with-why, strategic-persuasion-writing. Work in Claude Code and claude.ai.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/beyond-obvious",
+        "./skills/farnsworth-rhetoric",
+        "./skills/great-demo",
+        "./skills/human-narrative",
+        "./skills/humanizer",
+        "./skills/start-with-why",
+        "./skills/strategic-persuasion-writing"
+      ]
+    },
+    {
+      "name": "research",
+      "description": "Research skills: source-check (claim verification with subagents) and split-pdf. Need Claude Code.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/source-check",
+        "./skills/split-pdf"
+      ]
+    }
+  ]
+}
