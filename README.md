@@ -8,14 +8,14 @@ The repository is a plugin marketplace named `tonysina-skills` with two plugins,
 
 | Skill | Plugin | What it does |
 |---|---|---|
-| [beyond-obvious](skills/beyond-obvious/SKILL.md) | writing | Generates diverse options beyond predictable defaults using verbalized sampling. |
-| [farnsworth-rhetoric](skills/farnsworth-rhetoric/SKILL.md) | writing | Applies classical rhetorical figures to make existing writing more memorable and persuasive, per Farnsworth's Classical English Rhetoric. |
+| [beyond-obvious](skills/beyond-obvious/SKILL.md) ([notes](docs/beyond-obvious.md)) | writing | Generates diverse options beyond predictable defaults using verbalized sampling. |
+| [farnsworth-rhetoric](skills/farnsworth-rhetoric/SKILL.md) ([notes](docs/farnsworth-rhetoric.md)) | writing | Applies classical rhetorical figures to make existing writing more memorable and persuasive, per Farnsworth's Classical English Rhetoric. |
 | [great-demo](skills/great-demo/SKILL.md) | writing | Applies Peter Cohan's Great Demo! method to design, critique and qualify software demonstrations. |
 | [human-narrative](skills/human-narrative/SKILL.md) ([notes](docs/human-narrative.md)) | writing | Audits writing for AI-elevated narrative patterns and guides structural rewrites so it reads as human-authored. |
 | [humanizer](skills/humanizer/SKILL.md) ([notes](docs/humanizer.md)) | writing | Removes signs of AI-generated writing from text, based on Wikipedia's "Signs of AI writing" page. Began from [blader/humanizer](https://github.com/blader/humanizer) (MIT), see [NOTICE](skills/humanizer/NOTICE.md). |
-| [start-with-why](skills/start-with-why/SKILL.md) | writing | Creates inspiring content using Simon Sinek's Golden Circle (WHY to HOW to WHAT). |
-| [strategic-persuasion-writing](skills/strategic-persuasion-writing/SKILL.md) | writing | Generates persuasive language scripts using behavioral influence models (FATE, PCP, Six-Axis) from Chase Hughes' The Behavior Ops Manual. |
-| [source-check](skills/source-check/SKILL.md) | research | Verifies factual claims in a draft against primary sources, with one narrow agent per claim. |
+| [start-with-why](skills/start-with-why/SKILL.md) ([notes](docs/start-with-why.md)) | writing | Creates inspiring content using Simon Sinek's Golden Circle (WHY to HOW to WHAT). |
+| [strategic-persuasion-writing](skills/strategic-persuasion-writing/SKILL.md) ([notes](docs/strategic-persuasion-writing.md)) | writing | Generates persuasive language scripts using behavioral influence models (FATE, PCP, Six-Axis) from Chase Hughes' The Behavior Ops Manual. |
+| [source-check](skills/source-check/SKILL.md) ([notes](docs/source-check.md)) | research | Verifies factual claims in a draft against primary sources, with one narrow agent per claim. |
 | [split-pdf](skills/split-pdf/SKILL.md) ([notes](docs/split-pdf.md)) | research | Reads a long PDF into a structured notes file saved next to it, in chunks of up to 40 pages. |
 
 ## Install

@@ -13,7 +13,7 @@ description: >
   more claims there are. Do NOT use to judge whether a sourced fact supports
   the argument, to write the draft, or to fact-check opinions.
 metadata:
-  version: 1.0.3
+  version: 1.0.4
 ---
 
 # Source Check
@@ -21,12 +21,6 @@ metadata:
 Verify that every factual claim in a draft traces to a primary authoritative source, by giving each claim its own agent rather than checking them all in one pass.
 
 The job is bounded. Per claim: does a first-hand source say this, in these words, with this number? It does not decide whether the claim earns its place in the draft or proves the point. Those stay with the author.
-
-## Why many agents
-
-One agent asked to check forty claims in a single pass drifts. Early claims get a real source hunt; later ones get pattern-matched against a "sounds right" prior and linked to whatever ranks first. The effect is invisible: the author can't see which claims got rigor and which got a glance.
-
-This skill gives each claim its own agent with a full attention budget and a parallel sibling for the next claim. Claim forty gets the same hunt as claim one. The bottleneck moves to orchestration, which is what cheap parallel agents are for. This is the same structure as a per-citation bibliography audit, scoped to loose inline claims instead of formatted references.
 
 ## Requirement: subagents
 

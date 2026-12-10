@@ -16,7 +16,7 @@ description: >
   one named individual in a live decision (use
   strategic-persuasion-writing, and read its scope gate first).
 metadata:
-  version: 1.1.3
+  version: 1.1.4
 ---
 
 # Start with Why Writing Skill
@@ -25,7 +25,7 @@ Create inspiring thought leadership content using the Golden Circle framework. S
 
 ## Core Principle
 
-People don't buy WHAT you do, they buy WHY you do it. Inspiring content communicates from the inside out: WHY -> HOW -> WHAT. This works because the limbic brain (where decisions and loyalty originate) responds to belief and belonging, not to features and facts. The neocortex handles rational analysis, but the limbic brain drives behavior.
+People don't buy WHAT you do, they buy WHY you do it. Inspiring content communicates from the inside out: WHY -> HOW -> WHAT. This works because the limbic brain (where decisions and loyalty originate) responds to belief and belonging, not to features and facts.
 
 ## Workflow
 
@@ -115,7 +115,7 @@ If content fails the Celery Test, flag it to the user.
 - Show how values bring it to life (the HOW)
 - Present tangible proof (the WHAT)
 
-**Create belonging, not just agreement.** The goal of inside-out content is not just to communicate a belief, but to give readers something to belong to. The book shows that 250,000 people came to hear MLK speak not for him, but for themselves -- his belief aligned with theirs. Ask: does this content make like-minded people feel seen?
+**Create belonging, not just agreement.** The goal of inside-out content is not just to communicate a belief, but to give readers something to belong to. Ask: does this content make like-minded people feel seen?
 
 **Write for believers first.** Per the Law of Diffusion, your content must resonate with the ~16% who already share the belief (innovators and early adopters) before it can reach the majority. Content that tries to appeal to everyone appeals to no one. Speak to those who already feel what you feel; they will spread the message to the rest. See `references/diffusion-and-tipping-points.md` for more detail.
 

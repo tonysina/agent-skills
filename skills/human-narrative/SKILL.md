@@ -15,7 +15,7 @@ description: |
   (use farnsworth-rhetoric), grammar or style-only fixes, technical documentation,
   runbooks, process instructions, data reporting, legal language, or RFP answers.
 metadata:
-  version: 1.2.2
+  version: 1.2.3
 ---
 
 # Human-Narrative: Structural AI Pattern Removal
@@ -472,17 +472,4 @@ language, rule of three: not this skill's concern. Run `humanizer` after.
 Russell, J., Rajendhran, R., Pham, C.M., Iyyer, M., & Wieting, J. (2026). *StoryScope:
 Investigating idiosyncrasies in AI fiction.* COLM 2026. arXiv:2604.03136v6.
 
-- **Corpus.** 10,272 human-written short stories extracted from Books3 short-story
-  anthologies — published literary fiction — each paired with five LLM retellings of the same
-  prompt (Claude, DeepSeek, Gemini, GPT, Kimi). 61,608 stories, **~5,000 words each** (mean
-  target 6,242 / median 5,000), 304 extracted features per story.
-- **Detection.** The full 257-feature narrative model reaches **93.2% macro-F1**. The **30
-  core features this skill uses reach 84.8%** — slightly below style-only features (85.8%)
-  and well below raw-text baselines (TF-IDF+XGBoost 99.7%, ModernBERT 99.9%). The core set's
-  contribution is interpretability and edit-robustness, not raw detection power.
-- **Robustness (§4.2).** After LAMP span-level artifact rewriting on 278 Gemini stories, the
-  narrative model still detects them at **93.9% macro-F1 vs 95.5% unedited — a 1.6-point
-  drop.** This is the result that justifies a structural skill separate from `humanizer`.
-- **Feature tables.** Table 14 (20 AI-characterizing features), Table 15 (13
-  human-characterizing), Table 16 (all 30 with human/AI means and gaps). Gaps and scales
-  in `references/features.md`.
+Gaps and scales in `references/features.md`.

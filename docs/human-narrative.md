@@ -12,6 +12,22 @@ features. That sums to 33 rows over 30 distinct features, because **Reference Ex
 **Subplot Integration**, and **Dominant Emotional Expression** each appear on both sides with
 a different option value elevated. Table 16 reproduces all of them with means and gaps.
 
+## Corpus and detection results
+
+- **Corpus.** 10,272 human-written short stories extracted from Books3 short-story
+  anthologies — published literary fiction — each paired with five LLM retellings of the same
+  prompt (Claude, DeepSeek, Gemini, GPT, Kimi). 61,608 stories, **~5,000 words each** (mean
+  target 6,242 / median 5,000), 304 extracted features per story.
+- **Detection.** The full 257-feature narrative model reaches **93.2% macro-F1**. The **30
+  core features this skill uses reach 84.8%** — slightly below style-only features (85.8%)
+  and well below raw-text baselines (TF-IDF+XGBoost 99.7%, ModernBERT 99.9%). The core set's
+  contribution is interpretability and edit-robustness, not raw detection power.
+- **Robustness (§4.2).** After LAMP span-level artifact rewriting on 278 Gemini stories, the
+  narrative model still detects them at **93.9% macro-F1 vs 95.5% unedited — a 1.6-point
+  drop.** This is the result that justifies a structural skill separate from `humanizer`.
+- **Feature tables.** Table 14 (20 AI-characterizing features), Table 15 (13
+  human-characterizing), Table 16 (all 30 with human/AI means and gaps).
+
 ## Means and gaps (Table 16)
 
 **Gap = Human − AI throughout.** Negative gaps are AI-elevated. The AI column averages

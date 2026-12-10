@@ -18,7 +18,7 @@ description: |
   or use start-with-why/strategic-persuasion-writing,
   then return here to sharpen it).
 metadata:
-  version: 1.1.10
+  version: 1.1.11
 ---
 
 # Farnsworth Rhetoric: Memorable Writing
@@ -128,8 +128,6 @@ can.
 - **Saxon default.** Trigger: three or more Latinate polysyllables in one sentence, or a
   chain of abstract nouns. Move: turn nominalizations back into verbs. "The
   implementation of our transformation initiative will require" → "We will have to."
-  Corpus comparison finds Latinate polysyllables and nominalisations elevated in current
-  model output, so this rule has empirical support and not only a craft argument.
 - **Saxon finish.** Trigger: a sentence or paragraph ends on a Latinate polysyllable
   (`-tion`, `-ment`, `-ity`, `-ance`, `-ize`). Move: rebuild so the last word is a
   stressed Saxon monosyllable. The last word rings longest.
@@ -191,8 +189,7 @@ shape*. Three is the number that resolves; two feels open, four feels like a lis
 **Load-bearing test — required.** An isocolon earns its place only if each member adds
 something the others don't. Ask: could I cut this to one member and lose information?
 If no, cut it to one. Interchangeable adjectives and padded parallel phrases are
-humanizer's decorative triad (`RULE-OF-3`), not a figure. humanizer states the same
-load-bearing test from its side, so the two skills agree on which triads survive.
+humanizer's decorative triad (`RULE-OF-3`), not a figure.
 
 Fails the test: "We value innovation, collaboration, integrity, excellence, and growth."
 (Five interchangeable abstractions. Cut to what you actually do.)
@@ -472,14 +469,3 @@ tests don't fire cleanly, the output reads as a fortune cookie.
 
 **Some flatness is correct.** A recall notice, a status update, a price change — these
 should be flat. Check the register table before doing anything.
-
----
-
-## Source
-
-Ward Farnsworth, *Classical English Rhetoric* (2011) and *Classical English Style* (2020),
-plus his interview on David Perell's "How I Write" podcast.
-
-Quotations are as delivered, condensed where noted. One exception: the active-voice
-version of Churchill's "so much owed by so many to so few" in `references/figures.md` is
-Farnsworth's own hypothetical foil, not a line Churchill wrote — it is labeled there.

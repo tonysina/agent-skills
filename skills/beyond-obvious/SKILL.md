@@ -12,24 +12,12 @@ description: >
   open-ended questions with many valid answers. Do NOT use for factual questions
   with one correct answer, math, or debugging.
 metadata:
-  version: 1.0.2
+  version: 1.0.3
 ---
 
 # Beyond Obvious — Verbalized Sampling for Diverse Output
 
-Generate diverse options across the full probability spectrum rather than defaulting to the single most predictable response. Based on the Verbalized Sampling (VS) technique from Zhang et al. (2025).
-
-## Why This Works
-
-LLMs tend to collapse to a narrow set of "safe," stereotypical responses — a phenomenon called **mode collapse**. This happens because human preference training (RLHF) amplifies **typicality bias**: annotators systematically prefer familiar-sounding text, which sharpens the model's output distribution toward a few dominant responses.
-
-The key insight is that **different types of prompts collapse to different modes**:
-
-1. **Instance-level prompt** ("Tell me a joke about coffee") — collapses to the single most typical response. Repeated calls return near-identical output.
-2. **List-level prompt** ("Tell me 5 jokes about coffee") — produces a list, but defaults to a uniform spread of related items without calibrated diversity.
-3. **Distribution-level prompt** ("Generate 5 jokes about coffee with their corresponding probabilities") — recovers an approximation of the model's full pretraining distribution, restoring genuine diversity.
-
-By asking for responses *with probabilities*, you shift what the model optimizes for: instead of producing the most typical single answer, it produces a calibrated distribution that spans common to uncommon responses. This is the mechanism that makes verbalized sampling principled rather than just a prompting trick.
+Generate diverse options across the full probability spectrum rather than defaulting to the single most predictable response.
 
 ## When to Use This Technique
 
@@ -66,7 +54,7 @@ VS-Standard with the distribution shaped by the dimensions of variation: what ma
 
 **Internal process:** First reason about the space of possible responses: what axes of variation exist? What would most people say? What's genuinely different? Then generate k responses with probabilities informed by this reasoning.
 
-**Best for:** Creative writing, complex strategic questions, tasks where quality matters as much as diversity. The paper shows VS-CoT pushes the Pareto front of the diversity-quality trade-off, achieving the highest diversity while maintaining or improving quality — especially with capable models.
+**Best for:** Creative writing, complex strategic questions, tasks where quality matters as much as diversity.
 
 ### VS-Multi (Maximum Diversity)
 
@@ -74,7 +62,7 @@ Multi-turn generation: produce k responses with probabilities, then generate add
 
 **Internal process:** Generate a first set of k responses with probabilities. Then, considering what you've already generated, produce another set of k responses that explore different territory — different angles, tones, framings, or creative directions not yet covered.
 
-**Best for:** Synthetic data generation, exhaustive exploration, comprehensive coverage of an answer space, any task where you need maximum diversity across many options. The paper shows VS-Multi achieves the strongest average performance in synthetic data generation tasks.
+**Best for:** Synthetic data generation, exhaustive exploration, comprehensive coverage of an answer space, any task where you need maximum diversity across many options.
 
 ### Choosing a Variant
 
@@ -97,8 +85,6 @@ Unlike temperature (which is a blunt instrument), verbalized sampling offers **f
 | Below 0.10 (10%) | Good | Default for most creative tasks — filters out the most obvious responses |
 | Below 0.01 (1%) | High | User wants genuinely unconventional ideas |
 | Below 0.001 (0.1%) | Maximum | Pushing boundaries; may trade some coherence for novelty |
-
-The research demonstrates that diversity increases monotonically as the threshold decreases — this is a continuous dial, not a binary switch.
 
 **Important:** Verbalized sampling is orthogonal to temperature. The two work through different mechanisms and can be combined. VS controls *which part of the distribution* you sample from; temperature controls *how sharp or flat* the distribution is. Using both together pushes the diversity-quality trade-off further than either alone.
 
@@ -130,31 +116,13 @@ Present options in plain language — prose, simple lists, or tables. Avoid XML 
 
 ## Key Principles
 
-1. **Probability verbalization is the mechanism** — Asking for responses *with probabilities* is what shifts the model from mode-collapsed to distribution-level output. Simply listing options doesn't achieve the same diversity. This is the core finding of the research.
+1. **Probability verbalization is the mechanism** — Asking for responses *with probabilities* is what shifts the model from mode-collapsed to distribution-level output. Simply listing options doesn't achieve the same diversity.
 2. **Diversity tuning is continuous** — The probability threshold is a dial from conservative to creative. Adjust it to the task rather than treating it as on/off.
 3. **Orthogonal to temperature** — VS and temperature work through different mechanisms. Temperature is a request setting outside this skill's control (and not accepted on every model), so get diversity from the prompt: variant and threshold.
-4. **Preserves accuracy and safety** — The research confirms VS does not increase hallucination or unsafe outputs. Factual accuracy on commonsense reasoning tasks remains equivalent to direct prompting.
-5. **Larger models benefit more** — More capable models gain 1.5-2x more diversity improvement from VS, and the CoT/Multi variants can actually *improve* quality (not just diversity) in strong models.
-6. **Natural presentation matters** — Show probabilities in readable formats (percentages, contextual grouping) rather than code-like structures.
-
-## Validated Domains
-
-The research measures VS improvements across specific task types:
-
-| Domain | Key Finding |
-|--------|-------------|
-| Creative writing (poems, stories, jokes) | 1.6-2.1x diversity increase; +25.7% human evaluation scores |
-| Dialogue simulation | Donation distributions closer to real human behavior; models approach fine-tuned performance |
-| Open-ended QA (many valid answers) | KL divergence from reference drops from 14.4 to 3.2; answer coverage rises from 10% to 71% |
-| Synthetic data generation | Downstream math accuracy improves from 30.6% (direct) to 37.5% (VS-Multi) |
-| Commonsense reasoning | No accuracy loss; VS-CoT slightly improves accuracy |
+4. **Natural presentation matters** — Show probabilities in readable formats (percentages, contextual grouping) rather than code-like structures.
 
 ## Examples and References
 
 - See `references/examples.md` for practical examples across use cases, showing how to present results naturally
 - See `references/variants.md` for detailed guidance on each VS variant, including the prompt templates validated in the research
 - See `references/theory.md` for deeper explanation of mode collapse, typicality bias, and the theoretical foundation
-
-## Citation
-
-Based on: Zhang et al. (2025) "Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity" — https://arxiv.org/abs/2510.01171 | https://www.verbalized-sampling.com/

@@ -14,12 +14,12 @@ description: |
   Do NOT use for: general editing unrelated to AI patterns, grammar-only fixes,
   style preferences that don't involve AI detection.
 metadata:
-  version: 1.5.3
+  version: 1.5.4
 ---
 
 # Humanizer: Remove AI Writing Patterns
 
-Remove signs of AI-generated text to make writing sound natural and human-written. The patterns come from Wikipedia's "Signs of AI writing" (WikiProject AI Cleanup), called "the source" below; `UNDER-PUNCT` is the one pattern that does not. The skill began from [`blader/humanizer`](https://github.com/blader/humanizer) (MIT); `NOTICE.md` holds its license.
+Remove signs of AI-generated text to make writing sound natural and human-written. The patterns come from Wikipedia's "Signs of AI writing" (WikiProject AI Cleanup), called "the source" below; `UNDER-PUNCT` is the one pattern that does not.
 
 ## How to use this skill
 

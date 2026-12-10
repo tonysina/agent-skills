@@ -12,6 +12,10 @@ Constructions and residue (a negative parallelism, a generic closer, a challenge
 
 > No human block in the calibration set contained one.
 
+## Origin
+
+The skill began from [`blader/humanizer`](https://github.com/blader/humanizer) (MIT); `NOTICE.md` holds its license.
+
 ## Sources
 
 The pattern catalog follows [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), maintained by WikiProject AI Cleanup.
