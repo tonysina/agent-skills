@@ -16,7 +16,7 @@ description: >
   one named individual in a live decision (use
   strategic-persuasion-writing, and read its scope gate first).
 metadata:
-  version: 1.1.4
+  version: 1.1.5
 ---
 
 # Start with Why Writing Skill
@@ -214,7 +214,7 @@ This skill generates prose, and generated prose carries AI tells:
 
 Run `humanizer` on the draft before delivering it. When one line carries the piece -- a keynote's last sentence, a tagline, a post's closing invitation -- run `farnsworth-rhetoric` last, at its 1-figure budget. Never run farnsworth first: figures applied before humanizer get stripped by it.
 
-At Step 2a, if the user has no WHY and the first candidate passes the validation checklist, consider chaining `beyond-obvious` for 3-5 distinct candidates before committing -- the first statement that passes validation is rarely the truest one.
+At Step 2a, if the user has no WHY and the first candidate passes the validation checklist, consider chaining `beyond-obvious` for 3-5 distinct candidates before committing -- the first statement that passes validation is rarely the truest one. Each candidate must rest on something the user said in discovery and must name what it rests on, because a WHY is discovered, not invented. The user chooses. Don't offer a purpose the user's own material doesn't support.
 
 ## Examples of Inside-Out vs Outside-In
 
